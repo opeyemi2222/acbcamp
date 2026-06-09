@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ACB Camp 2026 Digital Hub</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">ACB CAMP 2026</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="nav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#houses">Houses</a></li>
+<li class="nav-item"><a class="nav-link" href="#leaderboard">Leaderboard</a></li>
+<li class="nav-item"><a class="nav-link" href="#schedule">Programme</a></li>
+<li class="nav-item"><a class="nav-link" href="#workshops">Workshops</a></li>
+<li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+<li class="nav-item"><a class="nav-link" href="#sponsors">Sponsors</a></li>
+<li class="nav-item"><a class="nav-link" href="#executives">Executives</a></li>
+<li class="nav-item"><a class="nav-link" href="#rules">Rules</a></li>
+<li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero-section text-white">
+
+<div class="container">
+<div class="row align-items-center min-vh-100">
+
+<div class="col-lg-7">
+
+<h1 class="display-3 fw-bold">
+Rooted in Christ,<br>Ready for Service
+</h1>
+
+<p class="lead">Colossians 2:6–7</p>
+
+<p>June 11 – 14, 2026</p>
+
+<div id="countdown" class="countdown-box"></div>
+
+</div>
+
+</div>
+</div>
+
+</section>
+
+<!-- STATS -->
+<section class="py-5">
+<div class="container">
+<div class="row g-4 text-center">
+
+<div class="col-md-3"><div class="card stat-card"><div class="card-body"><h2>4</h2><p>Days</p></div></div></div>
+<div class="col-md-3"><div class="card stat-card"><div class="card-body"><h2>7</h2><p>Houses</p></div></div></div>
+<div class="col-md-3"><div class="card stat-card"><div class="card-body"><h2>6</h2><p>Lectures</p></div></div></div>
+<div class="col-md-3"><div class="card stat-card"><div class="card-body"><h2>4</h2><p>Workshops</p></div></div></div>
+
+</div>
+</div>
+</section>
+
+<!-- HOUSES -->
+<section id="houses" class="py-5 bg-light">
+<div class="container">
+
+<h2 class="text-center mb-4">Camp Houses</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4"><div class="card house-card"><div class="card-body">Revd Samuel Idowu House</div></div></div>
+<div class="col-md-4"><div class="card house-card"><div class="card-body">Omoba Adebambo Adesanya</div></div></div>
+<div class="col-md-4"><div class="card house-card"><div class="card-body">Prof. Oluseyi Ajayi</div></div></div>
+<div class="col-md-4"><div class="card house-card"><div class="card-body">Pharm. Ogundeko</div></div></div>
+<div class="col-md-4"><div class="card house-card"><div class="card-body">Onakoya House</div></div></div>
+<div class="col-md-4"><div class="card house-card"><div class="card-body">Sir Egwuogu House</div></div></div>
+<div class="col-md-4"><div class="card house-card"><div class="card-body">Hon. Justice Osisanya House</div></div></div>
+
+</div>
+</div>
+</section>
+
+<!-- LEADERBOARD -->
+<section id="leaderboard" class="py-5">
+
+<div class="container">
+<h2 class="text-center mb-4">Leaderboard</h2>
+
+<table class="table table-bordered">
+<thead class="table-dark">
+<tr>
+<th>Rank</th>
+<th>House</th>
+<th>Points</th>
+</tr>
+</thead>
+
+<tbody id="leaderboardBody"></tbody>
+</table>
+
+</div>
+</section>
+
+<!-- PROGRAMME -->
+<!-- <section id="schedule" class="py-5 bg-light">
+<div class="container">
+
+<h2 class="text-center mb-4">Programme</h2>
+
+<div class="accordion">
+
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#d1">Day 1</button>
+</h2>
+<div id="d1" class="accordion-collapse collapse show">
+<div class="accordion-body">Arrival, Opening Service, Orientation</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#d2">Day 2</button>
+</h2>
+<div id="d2" class="accordion-collapse collapse">
+<div class="accordion-body">Bible Study, Lectures, Games, Social Night</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#d3">Day 3</button>
+</h2>
+<div id="d3" class="accordion-collapse collapse">
+<div class="accordion-body">Leadership, Drug Awareness, Camp Fire</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</section> -->
+
+<section id="schedule" class="py-5 bg-light">
+
+<div class="container">
+
+<div class="text-center mb-5">
+<h2>Camp Programme</h2>
+<p>ACB Camp 2026 Schedule</p>
+</div>
+
+<div class="accordion" id="programmeAccordion">
+
+<!-- DAY 1 -->
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#day1">
+
+DAY 1 — THURSDAY, JUNE 11
+</button>
+</h2>
+
+<div id="day1"
+class="accordion-collapse collapse show">
+
+<div class="accordion-body">
+
+<h5>Arrival & Opening Activities</h5>
+
+<ul>
+<li>4:00pm – 5:30pm Registration & Arrival</li>
+
+<li>5:30pm – 7:00pm Opening Service
+<ul>
+<li>The Mission of the Brigade</li>
+<li>Matthew 5:16</li>
+<li>Ven. Niyi Fagbule</li>
+</ul>
+</li>
+
+<li>7:00pm – 7:30pm Grouping & Orientation</li>
+
+<li>7:30pm – 8:30pm Opening Parade Rehearsal & Night Prayer</li>
+
+<li>8:30pm Dinner (Rice)</li>
+
+</ul>
+
+</div>
+</div>
+</div>
+
+<!-- DAY 2 -->
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#day2">
+
+DAY 2 — FRIDAY, JUNE 12
+</button>
+</h2>
+
+<div id="day2"
+class="accordion-collapse collapse">
+
+<div class="accordion-body">
+
+<ul>
+
+<li>Bible Study Session 1
+<ul>
+<li>Rooted in Christ</li>
+<li>Colossians 2:6–7</li>
+<li>Bro. Jide Olupitan</li>
+</ul>
+</li>
+
+<li>Official Opening Ceremony</li>
+
+<li>Lecture 1
+Faith, Fellowship & Brotherhood</li>
+
+<li>Workshop Session 1</li>
+
+<li>Lecture 2
+Balancing Academics, Work & Brigade Activities</li>
+
+<li>Group Competitions & Games</li>
+
+<li>Lecture 3
+Entrepreneurship & Life Skills</li>
+
+<li>Social Night</li>
+
+</ul>
+
+</div>
+</div>
+</div>
+
+<!-- DAY 3 -->
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#day3">
+
+DAY 3 — SATURDAY, JUNE 13
+</button>
+</h2>
+
+<div id="day3"
+class="accordion-collapse collapse">
+
+<div class="accordion-body">
+
+<ul>
+
+<li>Bible Study Session 2
+<ul>
+<li>Ready for Service</li>
+<li>Matthew 20:26–28</li>
+</ul>
+</li>
+
+<li>Lecture 4
+Leadership & Responsibility</li>
+
+<li>Lecture 5
+Discipline, Obedience & Christian Character</li>
+
+<li>Workshop Session 2</li>
+
+<li>Lecture 6
+Drug Abuse & Its Danger Among Youth</li>
+
+<li>Drug Abuse Rally</li>
+
+<li>Band Competition</li>
+
+<li>Camp Fire & Closing Praise Night</li>
+
+</ul>
+
+</div>
+</div>
+</div>
+
+<!-- DAY 4 -->
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#day4">
+
+DAY 4 — SUNDAY, JUNE 14
+</button>
+</h2>
+
+<div id="day4"
+class="accordion-collapse collapse">
+
+<div class="accordion-body">
+
+<ul>
+<li>6:00am – Morning Devotion</li>
+<li>7:00am – 9:00am Cleaning of Camp Ground</li>
+<li>Departure</li>
+</ul>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- WORKSHOPS -->
+<section id="workshops" class="py-5">
+
+<div class="container">
+<h2 class="text-center mb-4">Workshops</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6"><div class="card workshop-card"><div class="card-body">Junior Section</div></div></div>
+<div class="col-md-6"><div class="card workshop-card"><div class="card-body">Senior Section</div></div></div>
+<div class="col-md-6"><div class="card workshop-card"><div class="card-body">Brigadier Section</div></div></div>
+<div class="col-md-6"><div class="card workshop-card"><div class="card-body">Officers</div></div></div>
+
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<!-- <section id="gallery" class="py-5 bg-light">
+<div class="container">
+
+<h2 class="text-center mb-4">Gallery</h2>
+
+<div class="row g-3">
+
+<div class="col-md-4"><img src="https://picsum.photos/500/300?1" class="gallery-img" alt="Camp gallery image 1" title="Camp gallery image 1"></div>
+<div class="col-md-4"><img src="https://picsum.photos/500/300?2" class="gallery-img" alt="Camp gallery image 2" title="Camp gallery image 2"></div>
+<div class="col-md-4"><img src="https://picsum.photos/500/300?3" class="gallery-img" alt="Camp gallery image 3" title="Camp gallery image 3"></div>
+
+</div>
+
+</div>
+</section> -->
+
+<!-- SPONSORS -->
+<section id="sponsors" class="py-5">
+<div class="container text-center">
+
+<h2 class="mb-4">Sponsors</h2>
+<p>Revd Samuel Idowu House  
+ <p>Omoba Adebambo Adesanya House</p>  
+ <p>Prof. Oluseyi Ajayi House</p>  
+ <p>Pharm. Ogundeko House</p>  
+ <p>Onakoya House</p>  
+ <p>Sir Egwuogu House</p>  
+ <p>Hon. Justice Osisanya House</p>
+
+</div>
+</section>
+
+<!-- EXECUTIVES -->
+<section id="executives" class="py-5 bg-light">
+<div class="container text-center">
+
+<h2 class="mb-4">Camp Executives</h2>
+<p>Camp Commandant - Mr. Olawole Adebamiro</p>
+<p>Deputy Camp Commandant- Mrs Abosede Adekoya</p>
+<p>Camp Adjutant - Mr. Babatunde Adesanya </p>
+<p>Deputy Camp Adjutant - Oyinkan</p>
+<p>O/c food - Mrs. Demilade Olayemi </p>
+<p>O/c Medical - Miss Funmi Adebanjo</p>
+<p>O/c Logistics - Bro Leke </p>
+<p>O/cProtocol - Bro Lekan  Oyeyemi</p>
+<p>Time Keeper: Mr Abiola Adeeko</p>
+<p>Camp registrar .. treasurer /Fin sec</p>
+<p>Welfare- Mama Adenugba </p>
+<p>Media and publicity team -  Bro Okoma Danie</p>
+<p>Camp chaplain: Revd Emmanuel Ogunbiyi</p>
+
+</div>
+</section>
+
+<!-- RULES -->
+<section id="rules" class="py-5">
+<div class="container">
+
+<h2 class="text-center mb-4">Camp Rules</h2>
+
+<ul class="list-group">
+<li class="list-group-item">Respect all leaders and officers</li>
+<li class="list-group-item">No late coming to sessions</li>
+<li class="list-group-item">Maintain discipline at all times</li>
+<li class="list-group-item">Wear proper camp uniform</li>
+<li class="list-group-item">No unauthorized movement</li>
+</ul>
+
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-5 bg-light">
+<div class="container">
+
+<h2 class="text-center mb-4">FAQ</h2>
+
+<div class="accordion">
+
+<div class="accordion-item">
+<button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">
+What time is arrival?
+</button>
+<div id="q1" class="accordion-collapse collapse show">
+<div class="accordion-body">Arrival starts 4:00pm on Day 1.</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">
+Is food provided?
+</button>
+<div id="q2" class="accordion-collapse collapse">
+<div class="accordion-body">Yes, meals are provided throughout camp.</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-5">
+<div class="container">
+
+<h2 class="text-center mb-4">Contact Us</h2>
+
+<div class="row g-4">
+
+<div class="col-lg-5">
+
+<div class="card p-4">
+
+<p>📞 +234 906 668 1922</p>
+<p>📍 ACB Camp Ground</p>
+
+<a href="https://wa.me/+234 906 668 1922" target="_blank" rel="noopener"
+class="btn btn-success w-100">
+WhatsApp Us
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-7">
+
+<form action="https://formsubmit.co/ambaliopeyemi957@gmail.com" method="POST">
+
+<input type="hidden" name="_captcha" value="false">
+
+<input class="form-control mb-2" name="name" placeholder="Name" required>
+<input class="form-control mb-2" name="email" placeholder="Email" required>
+<input class="form-control mb-2" name="subject" placeholder="Subject">
+<textarea class="form-control mb-2" name="message" rows="5" placeholder="Message"></textarea>
+
+<button class="btn btn-primary w-100">Send</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-4 bg-dark text-white">
+ACB Camp 2026 © All Rights Reserved
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
